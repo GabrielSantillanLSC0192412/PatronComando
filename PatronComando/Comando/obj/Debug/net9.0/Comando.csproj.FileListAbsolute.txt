@@ -1,0 +1,28 @@
+C:\Users\Gabriel Santillán\Documents\PatronComando\Comando\bin\Debug\net9.0\Comando.exe
+C:\Users\Gabriel Santillán\Documents\PatronComando\Comando\bin\Debug\net9.0\Comando.deps.json
+C:\Users\Gabriel Santillán\Documents\PatronComando\Comando\bin\Debug\net9.0\Comando.runtimeconfig.json
+C:\Users\Gabriel Santillán\Documents\PatronComando\Comando\bin\Debug\net9.0\Comando.dll
+C:\Users\Gabriel Santillán\Documents\PatronComando\Comando\bin\Debug\net9.0\Comando.pdb
+C:\Users\Gabriel Santillán\Documents\PatronComando\Comando\obj\Debug\net9.0\Comando.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Gabriel Santillán\Documents\PatronComando\Comando\obj\Debug\net9.0\Comando.AssemblyInfoInputs.cache
+C:\Users\Gabriel Santillán\Documents\PatronComando\Comando\obj\Debug\net9.0\Comando.AssemblyInfo.cs
+C:\Users\Gabriel Santillán\Documents\PatronComando\Comando\obj\Debug\net9.0\Comando.csproj.CoreCompileInputs.cache
+C:\Users\Gabriel Santillán\Documents\PatronComando\Comando\obj\Debug\net9.0\Comando.dll
+C:\Users\Gabriel Santillán\Documents\PatronComando\Comando\obj\Debug\net9.0\refint\Comando.dll
+C:\Users\Gabriel Santillán\Documents\PatronComando\Comando\obj\Debug\net9.0\Comando.pdb
+C:\Users\Gabriel Santillán\Documents\PatronComando\Comando\obj\Debug\net9.0\Comando.genruntimeconfig.cache
+C:\Users\Gabriel Santillán\Documents\PatronComando\Comando\obj\Debug\net9.0\ref\Comando.dll
+C:\Users\Gabriel Santillán\Documents\Patrones de diseño\PatronComando\Comando\bin\Debug\net9.0\Comando.exe
+C:\Users\Gabriel Santillán\Documents\Patrones de diseño\PatronComando\Comando\bin\Debug\net9.0\Comando.deps.json
+C:\Users\Gabriel Santillán\Documents\Patrones de diseño\PatronComando\Comando\bin\Debug\net9.0\Comando.runtimeconfig.json
+C:\Users\Gabriel Santillán\Documents\Patrones de diseño\PatronComando\Comando\bin\Debug\net9.0\Comando.dll
+C:\Users\Gabriel Santillán\Documents\Patrones de diseño\PatronComando\Comando\bin\Debug\net9.0\Comando.pdb
+C:\Users\Gabriel Santillán\Documents\Patrones de diseño\PatronComando\Comando\obj\Debug\net9.0\Comando.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Gabriel Santillán\Documents\Patrones de diseño\PatronComando\Comando\obj\Debug\net9.0\Comando.AssemblyInfoInputs.cache
+C:\Users\Gabriel Santillán\Documents\Patrones de diseño\PatronComando\Comando\obj\Debug\net9.0\Comando.AssemblyInfo.cs
+C:\Users\Gabriel Santillán\Documents\Patrones de diseño\PatronComando\Comando\obj\Debug\net9.0\Comando.csproj.CoreCompileInputs.cache
+C:\Users\Gabriel Santillán\Documents\Patrones de diseño\PatronComando\Comando\obj\Debug\net9.0\Comando.dll
+C:\Users\Gabriel Santillán\Documents\Patrones de diseño\PatronComando\Comando\obj\Debug\net9.0\refint\Comando.dll
+C:\Users\Gabriel Santillán\Documents\Patrones de diseño\PatronComando\Comando\obj\Debug\net9.0\Comando.pdb
+C:\Users\Gabriel Santillán\Documents\Patrones de diseño\PatronComando\Comando\obj\Debug\net9.0\Comando.genruntimeconfig.cache
+C:\Users\Gabriel Santillán\Documents\Patrones de diseño\PatronComando\Comando\obj\Debug\net9.0\ref\Comando.dll
